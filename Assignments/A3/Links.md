@@ -1,0 +1,4 @@
+- [code](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a3_spr24_student_code.zip)
+- [handout](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a3_spr24_student_handout.pdf)
+- [latex template](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a3_spr24_student_latex.zip)
+- [overleaf link](https://www.overleaf.com/read/cmyyxpbfzqyr#c58d0d)

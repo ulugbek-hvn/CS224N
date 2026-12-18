@@ -1,0 +1,4 @@
+- [code](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a4_spr24_student_code.zip)
+- [handout](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a4_spr24_student_handout.pdf)
+- [overleaf](https://www.overleaf.com/read/srrtnkygvdpj#fc4729)
+- [colab run script](https://colab.research.google.com/drive/193j033YPWyzooOK_C4tSBpnaguoewN7X?usp=sharing)

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><base href="https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1">
+
+  <title>Stanford CS 224N | Project Reports</title>
+
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
+
+  <!-- Google fonts -->
+  <link href='http://fonts.googleapis.com/css?family=Roboto:400,300' rel='stylesheet' type='text/css'>
+
+  <!-- Google Analytics -->
+  <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-60458624-1', 'auto');
+      ga('send', 'pageview');
+
+    </script>
+
+  <link rel="stylesheet" type="text/css" href="style.css" />
+
+</head>
+
+<body>
+<!-- <script src="header.js"></script> -->
+<!-- Navbar -->
+<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container">
+    <div class="navbar-header">
+      <a class="navbar-brand brand" href="index.html">CS224N Home</a>
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="index.html#coursework">Coursework</a></li>
+        <li><a href="index.html#schedule">Schedule</a></li>
+        <li><a href="office_hours.html">Office Hours</a></li>
+        <li><a href="project.html">Final projects</a></li>
+        <li><a href="https://canvas.stanford.edu/courses/191439/external_tools/3367">Lecture Videos</a></li>
+        <li><a href="https://edstem.org/us/courses/57406">Ed Forum</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div id="header" style="text-align:center">
+  <a href="http://nlp.stanford.edu/">
+    <img src="images/stanford-nlp-logo-new.jpg" class="logo-left">
+  </a>
+  <a href="http://stanford.edu/">
+    <img src="images/stanfordlogo.jpg" class="logo-right">
+  </a>
+  <h1>CS224N: Natural Language Processing with Deep Learning</h1>
+  <h3>Stanford / Spring 2024</h3>
+  <div style="clear:both;"></div>
+</div>
+
+<div>
+  <div class="container sec">
+    <div class="row">
+      <div class="col-xs-9">
+
+        <h2>Final poster session</h2>
+        We thank our sponsors: Forethought, Hudson River Trading, Hugging Face, and Sky9 Capital, for supporting the poster session!
+        <br><br>
+        The poster session was held at the <a href="https://maps.app.goo.gl/MYgtYPLv61NKsj3G6">McCaw Hall and Ford Gardens</a> from 11 AM to 3 PM on Monday, June 10th, 2024.
+        <br><br>
+      </div>
+      <div class="col-xs-3" style="text-align: center">
+        <img style="width:35%" src="images/sponsors/HRT.png" />
+        <img style="width:45%; margin: 15px 10px 25px 30px" src="images/sponsors/Forethought.png" />
+        <img style="width:30%" src="images/sponsors/HuggingFace.png" />
+        <img style="width:35%; margin: 25px 10px 25px 30px" src="images/sponsors/sky9.jpg" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sechighlight">
+  <div class="container sec">
+    <h2>Prizes</h2>
+    Congratulations to the following teams, who produced exceptional, prize-winning projects!
+    <h3>Sponsor's prize for best poster</h3>
+    <ul>
+      <li>
+        <strong><a href="final-reports/256735373.pdf">Intrinsic Systematicity Evaluation: Evaluating the intrinsic systematicity of LLMs</a></strong>. Ayush Chakravarthy.
+      </li>
+    </ul>
+    <h3>Student choice for best poster</h3>
+    <ul>
+      <li>
+        <strong><a href="final-reports/256912047.pdf">Enhancing Partisanship Prediction in Congressional Speeches</a></strong>. Amelia Leon, JB Jong Beom Lim, Sherry Yang.
+      </li>
+    </ul>
+  </div>
+</div>
+
+<div class="container sec">
+  <h2>Custom Projects</h2>
+  <table class="table">
+    <colgroup>
+      <col style="width:60%">
+      <col style="width:40%">
+    </colgroup>
+    <tbody>
+      <tr class="active"><th>Project name</th><th>Authors</th></tr>
+      <tr><td>AmzBERT: Enhanced Multi-Label Sentiment Classification for E-commerce Product Reviews</td><td>Zack Seifert</td></tr>
+      <tr><td>Weakly Supervised Automated Language Model Red-Teaming to Identify Likely Toxic Prompts</td><td>Houjun Liu</td></tr>
+      <tr><td>Patent Classification Using Large Language Models</td><td>Luke Mizuhashi</td></tr>
+      <tr><td><a href="final-reports/256564135.pdf">Text as outcome: Topic models within a causal inference framework</a></td><td>Juliette Coly</td></tr>
+      <tr><td>Mining Molecular Logics through Human Language: Predicting and Decoding Transcription Factor Logics on Gene Expression through LLM and transformer</td><td>Gyu (Gyuhyeon) Kim</td></tr>
+      <tr><td><a href="final-reports/256656329.pdf">From Infant to Toddler to Preschooler: Analyzing Language Acquisition in Language Models</a></td><td>Yash Shah</td></tr>
+      <tr><td><a href="final-reports/256663652.pdf">Using Iterative Back-Translation to Improve Neural Poetry Translation</a></td><td>Andrew Chen</td></tr>
+      <tr><td><a href="final-reports/256667022.pdf">Interpreting parking signs with lightweight large language models (LLMs)</a></td><td>Uche Ochuba</td></tr>
+      <tr><td>Exploring Themes and Outliers in CFPB Consumer Complaints</td><td>Jonathan Hague</td></tr>
+      <tr><td><a href="final-reports/256691877.pdf">Intelligent Interactive Large Language Model Planner: Responsive Personalized HomeRobot</a></td><td>Angel Zhang, Gadi Mark Sznaier Camps</td></tr>
+      <tr><td><a href="final-reports/256694719.pdf">Classification of clinical syndromes from patient-reported symptoms on social media</a></td><td>Evan Maestri</td></tr>
+      <tr><td><a href="final-reports/256696905.pdf">Transfer learning in audio-based emotion detection: surprising generalizability and limitations</a></td><td>Shunyu Yao</td></tr>
+      <tr><td><a href="final-reports/256701070.pdf">ReaL Stories: RL for Adaptive AI Storytelling</a></td><td>Aditya Sood, Aniket Mahajan, Ayaan Chand</td></tr>
+      <tr><td><a href="final-reports/256701224.pdf">Tailor-Made or Off-the-Rack? Comparing Domain-Specific and General-Domain Language Models on a Financial NLP Task</a></td><td>Irina Alexandra Marton</td></tr>
+      <tr><td><a href="final-reports/256711050.pdf">Cross attention for Text and Image Multimodal data fusion</a></td><td>Dongyeong Kim</td></tr>
+      <tr><td><a href="final-reports/256722488.pdf">Comparative Analysis of Foundation Models for Hospital Integration</a></td><td>Suhana Bedi, Miguel Fuentes</td></tr>
+      <tr><td>Active learning in DPO through gradient portfolio optimization</td><td>Josh Leib Kazdan, Ziang Song</td></tr>
+      <tr><td><a href="final-reports/256724569.pdf">GRAFT: Graph Retrieval Augmented Fine Tuning for Multi-Hop Query Summarization</a></td><td>Sunny Yu, Natalia Kokoromyti, Sonya Shi Jin</td></tr>
+      <tr><td><a href="final-reports/256725164.pdf">Diverse LLM Approaches in Essay Scoring: A Comparative Exploration of Many-Shot Prompting, LLM Jury Panels, and Model Fine-Tuning</a></td><td>Alexa Sparks, Matias Hoyl, Rizwaan Malik</td></tr>
+      <tr><td><a href="final-reports/256725260.pdf">Optimizing Large Language Models to Solve Crossword Puzzles</a></td><td>Ishan Mehta, Andrew Lipschultz, Ohm Patel</td></tr>
+      <tr><td><a href="final-reports/256726249.pdf">KAN-based Distillation in Language Modeling</a></td><td>Nick Mecklenburg</td></tr>
+      <tr><td><a href="final-reports/256728108.pdf">Handle With Care! A Mechanistic Case Study of DPO Out-of-Distribution Extrapolation</a></td><td>Ryan Park</td></tr>
+      <tr><td><a href="final-reports/256728728.pdf">Punk or Funk: Understanding the Performance of RoBERTa on Music Genre Classification</a></td><td>Andrew Bempong, Deveen Harischandra</td></tr>
+      <tr><td><a href="final-reports/256731769.pdf">Sparse Full-Rank MLPs for Increased Efficiency of Language Modeling</a></td><td>Aaryan Singhal, Quinn McIntyre</td></tr>
+      <tr><td><a href="final-reports/256732105.pdf">How Important is the Truth?</a></td><td>Rehaan Ahmad, Joseph Tan</td></tr>
+      <tr><td><a href="final-reports/256732118.pdf">Catch Me If You DAN: Outsmarting Prompt Injections and Jailbreak Schemes with Recollection</a></td><td>Alice Guo, Grace Jin, Jenny Wei</td></tr>
+      <tr><td>Query based Multi-document Summarizer and Image Synthesizer</td><td>Geeta Jakkamsetti</td></tr>
+      <tr><td><a href="final-reports/256732895.pdf">Finish Your Peas! Utilizing Multi-Label ImageClassification to Identify Food Items and Ingredients for Recipe Suggestions and Reducing Food Waste</a></td><td>Arianna Damiani, Prashaant Ranganathan</td></tr>
+      <tr><td>Engagement-based response selection for open-domain dialogue</td><td>Marcelo Peña</td></tr>
+      <tr><td><a href="final-reports/256734239.pdf">FlowState: Composing foundation models and retrieval for issue priority level prediction</a></td><td>Alex Gilbert, Gustavs Zilgalvis</td></tr>
+      <tr><td><a href="final-reports/256735149.pdf">Beyond IID Constraints: A Novel Approach to Identity Preference Optimization</a></td><td>Amirhossein Afsharrad</td></tr>
+      <tr><td><a href="final-reports/256735373.pdf">Intrinsic Systematicity Evaluation: Evaluating the intrinsic systematicity of LLMs</a></td><td>Ayush Chakravarthy</td></tr>
+      <tr><td><a href="final-reports/256736440.pdf">Numerous Multi-Pivot and Chained Pivot NMT for Low-Resource Language Translation</a></td><td>Cees Armstrong, Kevin Reso</td></tr>
+      <tr><td>Enhancing Language-Concordant Clinical Text Translation with Zero-shot NER</td><td>Ivan Lopez, Min Woo Sun</td></tr>
+      <tr><td><a href="final-reports/256736730.pdf">Better Call Sheared-LLaMA-2.7B: Optimized Summarization for Legal Documents</a></td><td>Varun Madan, Arunima Srivastav</td></tr>
+      <tr><td><a href="final-reports/256736750.pdf">Adapting Listen, Attend, and Spell to Enhance Brain-Computer Interfaces for Speech Decoding</a></td><td>Dylan Iskandar, Brian Ni, Vedant Singh</td></tr>
+      <tr><td><a href="final-reports/256736764.pdf">Narrative Detection Across Nations in Online Social Media Discourse</a></td><td>Sungbin Kim, Khaled Messai, Vikram Srinivasan</td></tr>
+      <tr><td><a href="final-reports/256736780.pdf">The First Proteinbender: A Novel "Structure-based Protein Search Engine"</a></td><td>Ethan Zhang, Saahil Sundaresan, Zane Chan</td></tr>
+      <tr><td><a href="final-reports/256736887.pdf">Investigating Language Model Cross-lingual Transfer for NLP Regression Tasks Through Contrastive Learning With LLM Augmentations</a></td><td>Raghav Ganesh, Raj Palleti</td></tr>
+      <tr><td><a href="final-reports/256800913.pdf">Chinese Poem Generator with Prefix Control</a></td><td>Yitong Lu</td></tr>
+      <tr><td><a href="final-reports/256801068.pdf">DeviceBERT: Applied Transfer Learning With Targeted Annotations and Vocabulary Enrichment to Identify Medical Device and Component Terminology in FDA Recall Summaries</a></td><td>Miriam Farrington</td></tr>
+      <tr><td><a href="final-reports/256804765.pdf">L-LLM: Large Language LEGO Models</a></td><td>Alex Wang, Calvin Laughlin</td></tr>
+      <tr><td><a href="final-reports/256807393.pdf">Adapting BERT to non-Western Dialects: A Case Study on Nigerian Pidgin English Slurs</a></td><td>Sathvik Nori, Adrian Adegbesan</td></tr>
+      <tr><td><a href="final-reports/256808758.pdf">Words and Wins: Enhancing Game Play with LLM Fine-Tuning by RL</a></td><td>Xuanzi Chen, Zhengjia Huang</td></tr>
+      <tr><td><a href="final-reports/256830561.pdf">From Preferences to Principles: Automated Principle Generation for Language Models</a></td><td>William Fang, Vikram Sivashankar</td></tr>
+      <tr><td>From Lies to Insights: Expanding and Understanding the LIAR Dataset</td><td>Felix Zhan</td></tr>
+      <tr><td><a href="final-reports/256832201.pdf">HieroLM: Egyptian Hieroglyph Recovery with Next Word Prediction Language Model</a></td><td>Xuheng Cai, Erica Zhang</td></tr>
+      <tr><td>Analyzing Sophia's Gradient Distributions in Language Model Pretraining</td><td>Raghav Kapoor</td></tr>
+      <tr><td><a href="final-reports/256838722.pdf">Investigating Improvement to English-Tigrinya Translation via Transfer Learning Over Varying Languages</a></td><td>Abel Dagne, Sheden Andemicael</td></tr>
+      <tr><td><a href="final-reports/256838758.pdf">Quality or Quantity? Comparing Domain-Adaptive Pre-training Approaches for Language Models with Mathematical Understanding</a></td><td>Christine Ye, Alexandre Acra</td></tr>
+      <tr><td><a href="final-reports/256839576.pdf">Knowledge-Enhanced Language Models: A Comparative Study of RAG and Embedding Methods</a></td><td>Adarsh Ambati, Nikash Chhadia</td></tr>
+      <tr><td><a href="final-reports/256840631.pdf">Optimizing Language Models for Safe Online Discourse: Developing Metrics and Models for Detoxifying Internet Conversations</a></td><td>Steven Li, Steven Le</td></tr>
+      <tr><td><a href="final-reports/256841647.pdf">Making Silicon Sing</a></td><td>Kadija Ismail, Imen Kedir</td></tr>
+      <tr><td><a href="final-reports/256843367.pdf">Active Learning for Efficient NLP Training</a></td><td>Daniel Lee, Thomas Yim, Ibrahim Dharhan</td></tr>
+      <tr><td><a href="final-reports/256844138.pdf">Character Understanding in Literary Texts: Leveraging TinyLlama for Advanced Character Analysis in the LiSCU Dataset</a></td><td>Katherine Wong</td></tr>
+      <tr><td><a href="final-reports/256844327.pdf">arXivBot: A Large Language Model Chatbot That Has High Factuality and Coverage by Few-Shot Grounding on arXiv</a></td><td>Xiaofeng Tang</td></tr>
+      <tr><td><a href="final-reports/256844435.pdf">SENTINEL: A Heterogeneous Ensemble Framework for Detecting AI-Generated Text in the Era of Advanced Language Models</a></td><td>Natalie Cao, Haocheng Fan</td></tr>
+      <tr><td><a href="final-reports/256844806.pdf">Predicting Stock Market Trends from News Articles And Price Trends using Transformers</a></td><td>Kasra Naftchi-Ardebili, Karanpartap Singh</td></tr>
+      <tr><td><a href="final-reports/256844931.pdf">Merging ‘Personas’ in Multi-Agent Systems of Language Models</a></td><td>Andy Dai, Sriya Mantena</td></tr>
+      <tr><td>Critical Learning Periods for Second Language Acquisition in Neural Language Models</td><td>Daniel Wurgaft, Jerome Han</td></tr>
+      <tr><td><a href="final-reports/256846228.pdf">Enhancing Practice Problem Retrieval with Deep Learning: A Rewriter-Retriever-Reranker Approach</a></td><td>Charles Joyner, Ronny Junkins, Mack Smith</td></tr>
+      <tr><td><a href="final-reports/256846460.pdf">Can LLMs Survive in the Desert? Evaluating Collaborative Capabilities of Generative Agents on a Classic Team-Building Problem</a></td><td>Yash Narayan, Daniel Shen, Ethan Zhang</td></tr>
+      <tr><td>SceneGrounder: Natural Language Scene Descriptions and Retrieval Augmented Generation for 3D Visual Tasks</td><td>Huy Nguyen, James Brown</td></tr>
+      <tr><td><a href="final-reports/256846781.pdf">RubricEval: A Scalable Human-LLM Evaluation Framework for Open-Ended Tasks</a></td><td>Vineel Bhat</td></tr>
+      <tr><td>Medical Named Entity Recognition and Relation Extraction from Clinical Notes</td><td>Ameya Jadhav, Sreyana Kukadia</td></tr>
+      <tr><td>The Invisible Author: Mapping AI Penetration in News Journalism</td><td>Jun Wang, Andrew Zhang</td></tr>
+      <tr><td>Developing a GPT-Based Autonomous Agent With Novel Workflow Execution Capabilities</td><td>Kenny Lam, Vaishnav Garodia</td></tr>
+      <tr><td><a href="final-reports/256846904.pdf">Improving speech brain-computer interface with conversation context</a></td><td>Brian Lee, Allison Tee</td></tr>
+      <tr><td><a href="final-reports/256847026.pdf">Negotiation Copilot: Exploring Ways to Build an AI Negotiation Assistant</a></td><td>Winson Cheng, Abhinav Agarwal</td></tr>
+      <tr><td>AuRA (Automated Retrieval-Augmented Generation (RAG) System Development)</td><td>Robby Manihani</td></tr>
+      <tr><td>KoWhisper: Efficient Bilingual Speech-to-Text for Edge Deployment</td><td>Jason Park, Harshit Gupta</td></tr>
+      <tr><td><a href="final-reports/256847192.pdf">Enhancing AI Creativity: A Multi-Agent Approach to Flash Fiction Generation with Small Open-Source Models</a></td><td>Alex Wang, Berwyn Berwyn, Jermaine Zhao</td></tr>
+      <tr><td><a href="final-reports/256847341.pdf">UltimateMedLLM-Llama3-8B: Fine-tuning Llama 3 for Medical Question-Answering</a></td><td>Jayson Meribe, Sean Zhang</td></tr>
+      <tr><td><a href="final-reports/256847361.pdf">PROCEED: Performance Routing Optimization for Cost-Efficient and Effective Deployment</a></td><td>Lichu Acuña, Odin Farkas</td></tr>
+      <tr><td><a href="final-reports/256847445.pdf">Improving Spanish-Mapudungun Translation through Transfer Learning</a></td><td>Eban Ebssa</td></tr>
+      <tr><td>EDU-RAG: A RAG Benchmark with Web-enhanced Content in Education Domain. Will RAG Help AI Tutor?</td><td>Xinxi Chen, Jingxu Gao</td></tr>
+      <tr><td><a href="final-reports/256847497.pdf">Mapping the Mind: Knowledge-Graph Augmented Retrieval</a></td><td>Nicholas Vo</td></tr>
+      <tr><td><a href="final-reports/256847963.pdf">Learning Semantic Complexities of NYT Connections</a></td><td>Emily Zhang, Yanan Jiang, Peixuan Ye</td></tr>
+      <tr><td><a href="final-reports/256865785.pdf">SuLaLoM: Structured Classification of Tabular Data with Large Language Models</a></td><td>Su Kara</td></tr>
+      <tr><td>AdaVid: Adaptive Video-Language Pretraining</td><td>Chaitanya Patel</td></tr>
+      <tr><td><a href="final-reports/256878985.pdf">PragMaBERT: Analyzing Pragmatic Markers in Political Speech</a></td><td>Matt Wise, Houda Nait El Barj</td></tr>
+      <tr><td><a href="final-reports/256889041.pdf">Robotic AssistEMT: An EMT Chatbot</a></td><td>Aanika Atluri, Sarah Barragan, Anusheh Chaudry</td></tr>
+      <tr><td>Knowledge Distillation of Deep Language Models for Electrification Information Extraction from Building Permits</td><td>Tony Liu</td></tr>
+      <tr><td>Shared Representation of Language in Broca’s Area and Large Language Models</td><td>Alisa Levin, Benyamin Meschede-Krasa, Yun Hwang</td></tr>
+      <tr><td>ModelFusion</td><td>Joong Kun Lee</td></tr>
+      <tr><td><a href="final-reports/256905144.pdf">PragMaBERT: Analyzing Pragmatic Markers in Political Speech</a></td><td>Matt Wise, Houda Nait El Barj</td></tr>
+      <tr><td><a href="final-reports/256908412.pdf">Comparative study between addition of one MAMBA block to Wav2Vec2 Pretrained model and Vanilla Pretrained model</a></td><td>Puchiss Panitpotjaman</td></tr>
+      <tr><td><a href="final-reports/256908428.pdf">Multi-Task Alignment Using Steering Vectors</a></td><td>Charles Li, Nahum Maru</td></tr>
+      <tr><td><a href="final-reports/256909155.pdf">Project Oracle: Autoregressive Future Event Prediction with Sequential Modeling and Transformers</a></td><td>Brian Wu, Katherine Wang, Ismail Mardin</td></tr>
+      <tr><td><a href="final-reports/256909456.pdf">DelT5: Dynamic Token Deletion for Efficient Byte-level Language Models</a></td><td>Julie Kallini</td></tr>
+      <tr><td>Formally Verify Generated Code</td><td>Livia Sun</td></tr>
+      <tr><td><a href="final-reports/256909826.pdf">Fine-tuning Digital Agents with BAGEL Trajectories</a></td><td>Alfred Yu, An Doan</td></tr>
+      <tr><td><a href="final-reports/256910038.pdf">Optimal Brain Projection: Neural Network Compression using Mixtures of Subspaces</a></td><td>Daniel Garcia</td></tr>
+      <tr><td><a href="final-reports/256910642.pdf">Mistriply: Encoding Human Algorithmic Processes into LMs for Teaching and Computation</a></td><td>Harviel Kyle Arcilla, Colette Do</td></tr>
+      <tr><td><a href="final-reports/256911547.pdf">Item Difficulty Modeling for a Sentence Reading Efficiency Task with Language Model Simulations</a></td><td>Wanjing Anya Ma</td></tr>
+      <tr><td><a href="final-reports/256911581.pdf">Improving Speech-to-Text Brain-Computer Interface Performance with Neural Decoders and Large Language Models</a></td><td>Laywood Fayne, Mohammad Rehan Ghori</td></tr>
+      <tr><td>Advancing Automated Content Moderation using Large Language Models</td><td>Harshit Gupta, Sidhant Bansal, Sneha Jayaganthan</td></tr>
+      <tr><td>Leveraging Language Models for Multiclass Classification of Unfair Clauses in Terms of Service</td><td>Shaurnav (Joy) Ghosh, Shrish Janarthanan</td></tr>
+      <tr><td><a href="final-reports/256911736.pdf">Talk To Me, Your Virtual AI Therapist: Advancing AI-Driven Psychotherapeutic Engagement with Sentiment Analysis</a></td><td>George Birikorang, Nathan Paek, Zoe Lynch</td></tr>
+      <tr><td><a href="final-reports/256911740.pdf">The impact of LLM pruning for fine-tuning</a></td><td>Varun Shanker, Sarah Chung</td></tr>
+      <tr><td><a href="final-reports/256911763.pdf">Curriculum Learning with TinyStories</a></td><td>Michail Christiaan Melonas</td></tr>
+      <tr><td><a href="final-reports/256911801.pdf">Beyond Single Commands: Evaluating LLMs on Multiple Instruction Sequences</a></td><td>Sagnik Bhattacharya, Vaastav Arora, Prateek Varshney</td></tr>
+      <tr><td><a href="final-reports/256911814.pdf">FinRAG: A Retrieval-Based Financial Analyst</a></td><td>Krrish Chawla, Allen Naliath</td></tr>
+      <tr><td><a href="final-reports/256911883.pdf">ClimateGrantLLM: Benchmarking grant recommendation engines for natural language descriptions of climate resilient infrastructure capital projects</a></td><td>Bhumikorn Kongtaveelert, Auddithio Nag, Peter Li</td></tr>
+      <tr><td><a href="final-reports/256911920.pdf">JEDI: Justifiable End-dialogue Driven Interaction for NPC Entities in Role-Playing Games</a></td><td>Willy Chan, Omar Abul-Hassan, Sokserey Sun</td></tr>
+      <tr><td><a href="final-reports/256911952.pdf">Efficient Translation of Natural Language to First-Order Logic Using Step-by-Step Distillation</a></td><td>Aliyan Ishfaq, Shreyas Sharma</td></tr>
+      <tr><td><a href="final-reports/256912047.pdf">Enhancing Partisanship Prediction in Congressional Speeches</a></td><td>Amelia Leon, JB Jong Beom Lim, Sherry Yang</td></tr>
+      <tr><td><a href="final-reports/256912125.pdf">Needle in a Haystack: Probing Transformer Capabilities to Recognize Non-Star-Free Languages</a></td><td>Richard Gu, Sambhav Gupta, Andy Tang</td></tr>
+      <tr><td><a href="final-reports/256912126.pdf">Forticode: A Benchmark for Evaluating the Robustness of Code Generation Models Against Adversarial Syntax Preserving Mutations</a></td><td>Amrit Baveja, Anant Singhal</td></tr>
+      <tr><td><a href="final-reports/256912147.pdf">Disarming Sleeper Agents: A Novel Approach Using Direct Preference Optimization</a></td><td>Katherine Worden, Jeong Shin</td></tr>
+      <tr><td><a href="final-reports/256912376.pdf">Now You See Me: Vision-enhanced BERT for obfuscated text abuse detection</a></td><td>Dylan Zhou</td></tr>
+      <tr><td><a href="final-reports/256917125.pdf">The Potential of Large Language Models in Assisting Data Augmentation for East Asian Digital Humanities</a></td><td>Fengyi Lin</td></tr>
+      <tr><td><a href="final-reports/256925521.pdf">Expanding Horizons in RAG: Exploring and Extending the Limits of RAPTOR</a></td><td>Alex Laitenberger</td></tr>
+      <tr><td><a href="final-reports/256925875.pdf">The Shades of Meaning: Investigating LLMs’ Cross-lingual Representation of Grounded Structures</a></td><td>Pinlin [Calvin] Xu, Garbo Chung</td></tr>
+      <tr><td><a href="final-reports/256938687.pdf">FolioLLM: Constructing portfolio of ETFs using Large Language Models</a></td><td>Andrey Popov, Oleg Roshka</td></tr>
+      <tr><td><a href="final-reports/256942674.pdf">Integrating Domain Knowledge for Financial QA: A Multi-Retriever RAG Approach with LLMs</a></td><td>Yukun Zhang, Stefan Elbl Droguett, Samyak Jain</td></tr>
+      <tr><td><a href="final-reports/256957654.pdf">Integrating Extra Linguistic Meaning into the BERT Framework</a></td><td>Riley Carlson, Bradley Moon, Ishaan Singh </td></tr>
+      <tr><td>A Contextual Approach Towards Financial Sentiment Analysis</td><td>Emma Sun</td></tr>
+      <tr><td><a href="final-reports/256963847.pdf">Enhancing Construction Project Management through a Cross-Modal Retrieval System</a></td><td>Jayadev Rajan</td></tr>
+      <tr><td>Large language models for sustainable food design</td><td>Anna Thomas</td></tr>
+      <tr><td><a href="final-reports/256968470.pdf">News to Numbers: NLP Stock Return Predictions</a></td><td>Shree Reddy, Henrique B. N. Monteiro, Lucas Werneck</td></tr>
+      <tr><td>Apollo: A Large Multi-Modal Model Capable of Sampling Videos at 8fps</td><td>Orr Zohar</td></tr>
+      <tr><td><a href="final-reports/256974654.pdf">Analyzing the Effectiveness of Morphologically Motivated Tokenization on Machine Translation for Low-Resource Languages</a></td><td>Abhishek Vangipuram, Emiyare Ikwut-Ukwa, William Huang</td></tr>
+      <tr><td><a href="final-reports/256976188.pdf">Hivemind: An Architecture to Amalgamate Fine-Tuned LLMs</a></td><td>Matthew Mattei, Matt Hsu, Ramya Iyer</td></tr>
+      <tr><td>Leveraging Long Context for Customer Support</td><td>Ian Lim</td></tr>
+      <tr><td><a href="final-reports/256979487.pdf">Course Recommendation Chatbot</a></td><td>Naama Bejerano, Emma Troast</td></tr>
+      <tr><td>From Headlines to Bottom Lines: Leveraging Earning Releases and News Headlines to Predict Stock Price Movement</td><td>Ananya Krishnan, Jinny Chung, Charles Shaviro</td></tr>
+      <tr><td><a href="final-reports/256980295.pdf">Leverage Augmented Large Language Models to build Hyper Personalized Recommendation Systems</a></td><td>Viveak Ravichandiran</td></tr>
+      <tr><td><a href="final-reports/256982092.pdf">Retrieval Augmented Verilog Generation</a></td><td>Joseph Rejive</td></tr>
+      <tr><td>Parsing FDA label data with LLMs</td><td>Jake Silberg</td></tr>
+      <tr><td><a href="final-reports/256984105.pdf">FAST: Finetuning Agents with Synthetic Trajectories</a></td><td>Flor Lozano-Byrne</td></tr>
+      <tr><td><a href="final-reports/256984984.pdf">Diving Under the Hood: Exploring LLM Conceptual Understanding Through Latent Embeddings</a></td><td>Kelvin Nguyen</td></tr>
+      <tr><td><a href="final-reports/256985783.pdf">Korean-English Neural Machine Translation with Language Style Control</a></td><td>Jiwon Jeong, Hyejin Lee, Youjin Song</td></tr>
+      <tr><td><a href="final-reports/256985788.pdf">Using Segmented Novel Views, Depth, and BERT Embeddings for Training in Robot Learning</a></td><td>Matt Strong</td></tr>
+      <tr><td><a href="final-reports/256987290.pdf">How Much Attention is "All You Need"?</a></td><td>Ignacio Fernandez, Duru Irmak Unsal</td></tr>
+      <tr><td><a href="final-reports/256987641.pdf">A case for pre-training in Compositional Generalization tasks</a></td><td>Ahmad Jabbar, Rhea Kapur</td></tr>
+      <tr><td>RubricEval - Scalable Human-LLM Evaluation of LLMs on Open-Ended Tasks Using Human-Written Rubrics</td><td>Stella Zhang</td></tr>
+      <tr><td><a href="final-reports/256987799.pdf">MuRST: Multilingual Recursive Summarization Trees</a></td><td>Tarini Mutreja, Saron Samuel, Humishka Zope</td></tr>
+      <tr><td><a href="final-reports/256988211.pdf">Simulating the Court: Legal Judgment Prediction through Relational Learning</a></td><td>Ein Jun</td></tr>
+      <tr><td><a href="final-reports/256988324.pdf">An Exploration of Transferring Domain Expertise</a></td><td>Jonathan Paul Hsu</td></tr>
+      <tr><td><a href="final-reports/256988454.pdf">Posetta: Language-Guided Protein Design</a></td><td>Haotian Du, Jingjia Liu, Tianyu Lu</td></tr>
+      <tr><td><a href="final-reports/256988631.pdf">Self Reward Scaling</a></td><td>Arjun Chandran</td></tr>
+      <tr><td><a href="final-reports/256988763.pdf">Optimizing Human-Agent Interaction: Evaluating Diverse Strategies for Human Input in the OptiMUS LLM Agent System</a></td><td>Idil Defne Çekin, Isaiah Hall</td></tr>
+      <tr><td>A Neuro-Symbolic Integration of LLMs and SMT-solvers for Trustworthy Logical Reasoning</td><td>Harun Khan</td></tr>
+      <tr><td><a href="final-reports/256988876.pdf">Experiments on Multi-Task Learning Framework over BERT for Performing Sentiment Analysis, Paraphrase Detection, and Semantic Textual Similarity Simultaneously</a></td><td>Florence Chen</td></tr>
+      <tr><td><a href="final-reports/256988967.pdf">arXivBot</a></td><td>Amr Sherif</td></tr>
+      <tr><td><a href="final-reports/256989002.pdf">Robust DPO with Convex-NN on Single GPU</a></td><td>Miria Feng</td></tr>
+      <tr><td>DNACLIP: Contrastive representation learning for joint embedding of DNA and natural language</td><td>Brian Kang</td></tr>
+      <tr><td><a href="final-reports/256989143.pdf">Taming Guidelines in the Wild</a></td><td>Anuj Iravane</td></tr>
+      <tr><td>Long Horizon Robotic Manipulation through Closed-Loop Mark-Based Visual Prompting</td><td>David Ihim</td></tr>
+      <tr><td>Context-Aware Gesture Interpretation in Augmented and Virtual Reality</td><td>Trishia El Chemaly</td></tr>
+      <tr><td><a href="final-reports/256989378.pdf">Reading Between the Minds: Context-Aware Brain-to-Text Decoding</a></td><td>Ellie Tanimura, Sarosh Khan</td></tr>
+      <tr><td><a href="final-reports/256989380.pdf">Clinical Text Summarization with LLM-Based Evaluation</a></td><td>Daphne Barretto, Matthew Jin, Bora Oztekin</td></tr>
+      <tr><td>Beauty and a Beat: Comparing and Combining the Utility of Lyrical and Acoustic Features to Identify Genuine Playlists</td><td>Naomi Eigbe</td></tr>
+      <tr><td><a href="final-reports/256989451.pdf">Tracing the Development of Word Meaning During Training</a></td><td>Shenghua Liu, Yiheng Ye</td></tr>
+      <tr><td>MoonSpeech - Training a tiny multi-modal LLM</td><td>Krishna Dusad</td></tr>
+      <tr><td>Integrating Clinical Note Synthesis with Synthetic EHR Data for Enhanced Healthcare Analysis</td><td>Jessica Yang, Riya Karumanchi</td></tr>
+      <tr><td>Automated Extraction and Detection of Selective Reporting in Publications of Landmark Cancer Trials</td><td>Maximilian Schuessler, Amanda Rodriguez, Selina Pi</td></tr>
+      <tr><td>An LLM-Based Recommender System for Scientific Papers</td><td>Vijay Josephs, Aaron Reed</td></tr>
+      <tr><td>Actions versus Objects: Understanding Gendering of Jobs through Language</td><td>Echo Yan Zhou</td></tr>
+    </tbody>
+  </table>
+  <h2>Default Projects</h2>
+  <table class="table">
+    <colgroup>
+      <col style="width:60%">
+      <col style="width:40%">
+    </colgroup>
+    <tbody>
+      <tr class="active"><th>Project name</th><th>Authors</th></tr>
+      <tr><td><a href="final-reports/256511391.pdf">Enhancing minBERT for Multi-Task NLP: Architectural and Training Innovations</a></td><td>Xinxie Wu</td></tr>
+      <tr><td><a href="final-reports/256525389.pdf">Enhancing multi-task fine-tuning on BERT-based model</a></td><td>Xiaochen Xiong</td></tr>
+      <tr><td><a href="final-reports/256598767.pdf">Task-Specific Parameter Efficient Fine-Tuning for Improving Multitask BERT</a></td><td>Brian K. Ryu
+      </td></tr>
+      <tr><td><a href="final-reports/256612936.pdf">Adapt BERT on Multiple Downstream Tasks</a></td><td>Ran Li</td></tr>
+      <tr><td><a href="final-reports/256689450.pdf">Post-Op BERT: Improving Gradient-Surgery on Imbalanced Data</a></td><td>Giancarlo Ricci</td></tr>
+      <tr><td><a href="final-reports/256697927.pdf">Improving Semantic Meaning of BERT Sentence Embeddings</a></td><td>Timothy Yao</td></tr>
+      <tr><td><a href="final-reports/256707873.pdf">Improving the Performance of BERT Using Contrastive Learning and Meta-Learning</a></td><td>Akash Gupta, Justin Shen, Peter Westbrook</td></tr>
+      <tr><td><a href="final-reports/256710549.pdf">Fine-Tuning BERT for Multi-Task Prediction</a></td><td>Uma Dayal</td></tr>
+      <tr><td>Robust Adaptation of BERT using SMART</td><td>Ozgur Cetin</td></tr>
+      <tr><td><a href="final-reports/256727006.pdf">Improving minBERT with Conditional Layer Normalization</a></td><td>Matan Abrams</td></tr>
+      <tr><td><a href="final-reports/256728134.pdf">Multi-task Learning with minBERT</a></td><td>Praneet Bhoj</td></tr>
+      <tr><td>optiBERT: Fine-Tuning BERT for Optimal Performance</td><td>Jirah Taylor</td></tr>
+      <tr><td><a href="final-reports/256732436.pdf">Multitask Finetuning for MinBERT</a></td><td>Ethan Boneh</td></tr>
+      <tr><td><a href="final-reports/256732598.pdf">ConCATenation Curiosity: Evaluating Multitask Performance of minBERT</a></td><td>Prithvi Krishnarao, Emily Redmond</td></tr>
+      <tr><td><a href="final-reports/256732792.pdf">Parameter Efficient Fine-Tuning for Multi-Task BERT</a></td><td>Zhen Wu, Genghan Zhang, Alexa Hu</td></tr>
+      <tr><td><a href="final-reports/256733006.pdf">Multi-task BERT Fine-Tuning with Gradient Tricks</a></td><td>Henry Ang</td></tr>
+      <tr><td><a href="final-reports/256733128.pdf">PowerBERT: Improving BERT with a Power Set Ensemble of Fine-Tuned Single and Multitask Models</a></td><td>Eric Lee, Kevin Song, Jeanette Han</td></tr>
+      <tr><td><a href="final-reports/256735000.pdf">PALs of MTL: Investigating Task Scheduling Algorithms in the Presence of PALs</a></td><td>Kris Jeong, Pauline Arnoud</td></tr>
+      <tr><td><a href="final-reports/256736504.pdf">BERT with LORA: Low-rank Adaptation Of Large Language Models</a></td><td>Tolu Oyeniyi</td></tr>
+      <tr><td><a href="final-reports/256736653.pdf">From BERT to Brilliance: An Analytical Approach to Advancing Multitask Learning for NLP</a></td><td>Akea Pavel, Adrian Mendoza-Perez</td></tr>
+      <tr><td><a href="final-reports/256736657.pdf">Comparing BERT Fine-Tuning Methods</a></td><td>Adrian Stoll, Jennifer Ho, Daniel Tyshler</td></tr>
+      <tr><td>Dynamic Weight Adjustment for Multitask BERT: An Approach to Sentiment, Paraphrase, and Similarity Tasks</td><td>Marco Pizarro</td></tr>
+      <tr><td>Multitask training BERT for Sentiment Analysis, Semantic Textual Similarity, and Paraphrase Detection</td><td>Feiyang Kuang</td></tr>
+      <tr><td><a href="final-reports/256736861.pdf">BERT Multitask Methods for Low-Parameter Fine-Tuning</a></td><td>Elton Manchester</td></tr>
+      <tr><td><a href="final-reports/256736952.pdf">miniBert Unleashed</a></td><td>John Cao, David Kwentua</td></tr>
+      <tr><td><a href="final-reports/256736971.pdf">Implementing and Enhancing minBERT for Optimized Performance on Multiple Downstream Classification Tasks</a></td><td>Priti Rangnekar</td></tr>
+      <tr><td><a href="final-reports/256818152.pdf">Multi-BERT: Investigating Methods for BERT Multitask Learning</a></td><td>Zach Benton</td></tr>
+      <tr><td><a href="final-reports/256821519.pdf">Expanding minBERT’s Scope: Integrating SimCSE, Ensemble Learning, and PANDA</a></td><td>Yasmina Abukhadra, Samantha Liu, Hannah Norman</td></tr>
+      <tr><td><a href="final-reports/256827366.pdf">Parameter Efficient BERT Fine-tuning</a></td><td>Ang Li</td></tr>
+      <tr><td><a href="final-reports/256830973.pdf">Hybrid BERT: Sharing Layers for Multitask Performance with Fewer Parameters</a></td><td>Jake North, Jared Weissberg</td></tr>
+      <tr><td><a href="final-reports/256837554.pdf">Rhapsody on a Theme of Gradient Surgery: Variations to Improve minBERT for Multi-Task Learning</a></td><td>Christian Femrite</td></tr>
+      <tr><td><a href="final-reports/256838700.pdf">minBERT Multi-Extended: Fine Tuning minBERT for Downstream Tasks</a></td><td>Jayna Huang, Isabella Lee, Sophie Zhang</td></tr>
+      <tr><td><a href="final-reports/256839766.pdf">BEES: Bi-Encoder Ensembles with Simple Contrastive Learning and Smoothness Induced Adversarial Regularization</a></td><td>Nithish Kaviyan Dhayananda Ganesh</td></tr>
+      <tr><td><a href="final-reports/256842696.pdf">minBERT and Downstream Tasks</a></td><td>Bay Foley-Cox, David Wendt</td></tr>
+      <tr><td><a href="final-reports/256843679.pdf">Too SMART for your own good: Multitask Fine-Tuning pre-trained minBERT through Regularized Optimization and hyper-parameter optimization</a></td><td>Proud Mpala, Wayne Chinganga</td></tr>
+      <tr><td><a href="final-reports/256843987.pdf">MathBERT: Increasing mathematical reasoning through Domain-Specific Fine-tuning and Optimization</a></td><td>John Founds, Carlos Santana</td></tr>
+      <tr><td><a href="final-reports/256844739.pdf">Implementing and Fine-Tuning BERT for Sentiment Classification, Paraphrase Detection and Semantic Similarity Analysis</a></td><td>Anqi Zhu, Antonio Torres Skillicorn, Kyra Sophie Kraft</td></tr>
+      <tr><td><a href="final-reports/256845880.pdf">BERT and Multitask Learning</a></td><td>Sureen Heer, Collin Jung, Adrian Molofsky</td></tr>
+      <tr><td><a href="final-reports/256846084.pdf">A Better Multitask BERT: Improving on Fine-Tuning</a></td><td>Andrea Hurtado, Sarah Teaw</td></tr>
+      <tr><td><a href="final-reports/256846196.pdf">Optimizing Multitask BERT: A Study of Sampling Methods and Advanced Training Techniques</a></td><td>Andrew Wu, Wesley Larlarb</td></tr>
+      <tr><td><a href="final-reports/256846268.pdf">YourBERT: Tailoring BERT for Precision</a></td><td>Paolo Tayag, Jack Walter</td></tr>
+      <tr><td><a href="final-reports/256846676.pdf">Utilizing Enhanced Deep Contextualized Word Embeddings for Downstream Tasks</a></td><td>Renaldo Venegas, Ethan Yuen</td></tr>
+      <tr><td><a href="final-reports/256847077.pdf">BERT on Multitask Training: Bimodality, Ensemble, Round-robin, Text-encoding, and More</a></td><td>Jiaxiang Ma, Yuchen Deng</td></tr>
+      <tr><td><a href="final-reports/256847264.pdf">Untitled</a></td><td>Betty Wu</td></tr>
+      <tr><td><a href="final-reports/256847358.pdf">Cooking A Multitude of Optimizations for BERT Multi-Task Mastery</a></td><td>Michael Cho, Michael Peter Hong, Michael Marcotte</td></tr>
+      <tr><td><a href="final-reports/256847376.pdf">Multi-Dimensional BERT: Bridging Versatility and Specialization in Multi-Task Learning</a></td><td>Emma Casey, Luke Moberly</td></tr>
+      <tr><td><a href="final-reports/256850229.pdf">Fine-tuning BERT for Multi-task Learning</a></td><td>Yutai Luo</td></tr>
+      <tr><td><a href="final-reports/256851463.pdf">Multitask and Task-specific Optimizations for minBERT</a></td><td>James Chen, Krish Parikh</td></tr>
+      <tr><td><a href="final-reports/256856640.pdf">Utilizing minBERT for Multiple Sentence-level Tasks</a></td><td>Qianhui Zheng</td></tr>
+      <tr><td><a href="final-reports/256861594.pdf">(Multi-gate) Mixture of ExBerts</a></td><td>O Sub Kwon</td></tr>
+      <tr><td>minBERT and Downstream Tasks</td><td>Zhihua Cai</td></tr>
+      <tr><td><a href="final-reports/256865732.pdf">Fine BERT</a></td><td>Xavier Millan, Yuvraj Baheti, Andrew Nguyen</td></tr>
+      <tr><td><a href="final-reports/256867713.pdf">UnBERTlievable: How Extensions to BERT Perform on Downstream NLP Tasks</a></td><td>Sophie Andrews, Naomi Boneh</td></tr>
+      <tr><td><a href="final-reports/256868981.pdf">PALs and MNRL: Adaptations for Multi-Task BERT</a></td><td>Lei Yin</td></tr>
+      <tr><td><a href="final-reports/256877201.pdf">Multitask BERT Fine-Tuning and Generative Adversarial Learning for Auxiliary Classification</a></td><td>Christopher Sun, Abishek Satish</td></tr>
+      <tr><td><a href="final-reports/256900864.pdf">SMART Fine-tuning</a></td><td>Zikui Wang</td></tr>
+      <tr><td><a href="final-reports/256904367.pdf">SLOTH: Semantic Learning Optimization and Tuning Heuristics for Enhanced NLP with minBERT</a></td><td>Phillip Miao, Cici Hou</td></tr>
+      <tr><td><a href="final-reports/256904567.pdf">Multitask Learning with BERT</a></td><td>Sanjaye Elayattu</td></tr>
+      <tr><td><a href="final-reports/256906365.pdf">An Exploration of Multi-Task Learning over minBERT</a></td><td>Chunming Peng, Max Yuan, Annie Wang</td></tr>
+      <tr><td>minBert with Cosine Similarity and PCGrad</td><td>Xiyuan Wu, Alan Zhang</td></tr>
+      <tr><td><a href="final-reports/256907158.pdf">BERT: Battling Overfitting with Multitask Learning and Ensembling</a></td><td>Javier Nieto, Annabelle Jayadinata</td></tr>
+      <tr><td><a href="final-reports/256907584.pdf">Strategies for Building Semantic Classification Dataset with LLM and Active Learning</a></td><td>Jerry Chan</td></tr>
+      <tr><td><a href="final-reports/256908474.pdf">BERT Goes to School: Improving BERT Embeddings Through Curriculum-Based Contrastive Learning and Synonym-Based Data Augmentation</a></td><td>Arnav Gangal, Martin Pollack, Russell Tran</td></tr>
+      <tr><td><a href="final-reports/256908489.pdf">Bagging the Singular Value Decomposition - A Joint Implementation of LoRA and Bootstrap Aggregating as a Fine-tuning Regime</a></td><td>Andri Vidarsson, Jacob Thornton, Raphaëlle Ramanantsoa</td></tr>
+      <tr><td><a href="final-reports/256909165.pdf">Research on the Application of Deep Learning-based BERT Model with Additional Pretraining and Multitask Fine-Tuning</a></td><td>Muran Yu, Ricky Liu</td></tr>
+      <tr><td><a href="final-reports/256909596.pdf">My PAL BERT: Using Projected Attention Layers and Additional Fine-Tuning Strategies to Improve BERT’s Performance on Downstream Tasks</a></td><td>Colin Michael Sullivan, Abhishek Kumar</td></tr>
+      <tr><td><a href="final-reports/256909607.pdf">Enhancing Multi-Task Learning with BERT</a></td><td>Josiah Griggs</td></tr>
+      <tr><td><a href="final-reports/256909948.pdf">minBERT-based Multitask Model using PAL-LoRA</a></td><td>Xian Wu</td></tr>
+      <tr><td><a href="final-reports/256910126.pdf">Enhacing minBERT by Leveraging CosineEmbeddingLoss Fine-Tuning and Multi-Task Learning with Gradient Surgery</a></td><td>Peter De La Cruz, Mohamed Musa, Yahaya Ndutu</td></tr>
+      <tr><td><a href="final-reports/256911915.pdf">Orthogonal Projection Loss for Multi-Headed Attention</a></td><td>Kyle McGrath</td></tr>
+      <tr><td><a href="final-reports/256912017.pdf">Enhancing Dev Accuracy with DoRA</a></td><td>Hayden Kim, Nilson Rodriguez Cadenas</td></tr>
+      <tr><td><a href="final-reports/256913223.pdf">SMARTer Multi-task Fine-tuning of BERT</a></td><td>Disha Ghandwani, Aditya Ghosh, Rahul Kanekar</td></tr>
+      <tr><td><a href="final-reports/256915648.pdf">Tuning Up BERT: A Symphony of Strategies for Downstream Tasks</a></td><td>Nick Soulounias</td></tr>
+      <tr><td><a href="final-reports/256920087.pdf">AllBERT: Mastering Multiple-Tasks Efficiently</a></td><td>Thierry Rietsch, Joe Serrano</td></tr>
+      <tr><td><a href="final-reports/256922496.pdf">Beyond BERT: a Multi-Tasking Journey Through Sampling, Loss Functions, Parameter-Efficient Methods, Ensembling, and More</a></td><td>Alycia Lee, Amanda Li</td></tr>
+      <tr><td><a href="final-reports/256924513.pdf">Enhancing BERT’s Performance on Downstream Tasks via Multitask Fine-Tuning and Ensembling</a></td><td>Lianfa Li</td></tr>
+      <tr><td><a href="final-reports/256924872.pdf">minBert and Downstream Tasks</a></td><td>Zhimin Tang</td></tr>
+      <tr><td>Multitask Contrastive Learning for Sentence Representation</td><td>Abdulaziz Alharbi</td></tr>
+      <tr><td><a href="final-reports/256935585.pdf">BERT’s Got Talent: Advanced Fine-Tuning Strategies for Better BERT Generalization</a></td><td>Grace Luo, Danny Lin</td></tr>
+      <tr><td>Separating Meaning From Weights in Sentence Embeddings</td><td>Haibib Kerim</td></tr>
+      <tr><td><a href="final-reports/256940449.pdf">A multi-objective approach to improving accuracy and efficiency in multitask BERT</a></td><td>Arpit Singh, Amitai Porat, Lin Ma</td></tr>
+      <tr><td><a href="final-reports/256940490.pdf">Supercharging MinBERT with Contrastive Learning & Self-Distillation</a></td><td>Cécile Logé Baccari</td></tr>
+      <tr><td><a href="final-reports/256942242.pdf">Parameter-Efficient Adaptation of BERT using LoRA and MoE</a></td><td>Li-Heng Lin, Yi-Ting Wu</td></tr>
+      <tr><td><a href="final-reports/256942787.pdf">Exploring Multi-Task Learning with Unbalanced Datasets and Gradient Surgery</a></td><td>Julien Darve</td></tr>
+      <tr><td><a href="final-reports/256948220.pdf">Multitask minBERT with Parameter-efficient Fine-tuning</a></td><td>Zhuoqi (Charlie) Zhang</td></tr>
+      <tr><td><a href="final-reports/256954154.pdf">Enhanced BERT Adaptation: Ensembling LoRA Models for Improved Fine-Tuning</a></td><td>Denis Tolkunov</td></tr>
+      <tr><td><a href="final-reports/256957238.pdf">Parameter-Efficient Learning Strategies for Multi-Task Applications of BERT</a></td><td>Irmak Sivgin, Mahmut Yurt</td></tr>
+      <tr><td>Efficient multi-task learning strategies for single BERT</td><td>Jiamin Sun, Xingjian Zhang</td></tr>
+      <tr><td><a href="final-reports/256961132.pdf">Exploring Transfer Learning and Multi-Task Learning: An Experimental Analysis of Diverse Architectures</a></td><td>Sayali Sonawane</td></tr>
+      <tr><td><a href="final-reports/256962947.pdf">Improving Multi-Task BERT Fine-Tuning: Effective Methods and Practices</a></td><td>Amy Wang, Haopeng Xue, Xinling Li</td></tr>
+      <tr><td><a href="final-reports/256963994.pdf">minBERT and Downstream Tasks</a></td><td>Ziyang Ding, Daniel Zou</td></tr>
+      <tr><td><a href="final-reports/256966900.pdf">BERT Multitask Learning in a Semi-Supervised Learning Setup</a></td><td>Danhua Yan</td></tr>
+      <tr><td><a href="final-reports/256966928.pdf">BERTille, a multitask BERT model made in France</a></td><td>Alexis Bonnafont, Malo Sommers, Salma Zainana</td></tr>
+      <tr><td><a href="final-reports/256967485.pdf">Enhancing BERT:The Effects of Additional Pretraining Using Downstream Task Relevant Datasets</a></td><td>Chase Nwamu</td></tr>
+      <tr><td><a href="final-reports/256971312.pdf">Strategies for Optimization of minBERT for Multi-Task Learning</a></td><td>Ankur Jai Sood, Cameron Heskett, Shinwoo Lee</td></tr>
+      <tr><td><a href="final-reports/256975170.pdf">How to make your BERT model an xBERT in multitask learning?</a></td><td>Xingshuo Xiao</td></tr>
+      <tr><td><a href="final-reports/256975181.pdf">ComBERT: Improving Multitask-BERT with Combinations of Scale-invariant Optimization and Parameter-efficient Fine-tuning</a></td><td>Harper Hua, Ruiquan Gao
+      , Xinyi(Jojo) Zhao</td></tr>
+      <tr><td><a href="final-reports/256978289.pdf">Fine-tune miniBERT for multi-task learning</a></td><td>Geo Zhang</td></tr>
+      <tr><td><a href="final-reports/256979182.pdf">Hybrid Multitask Learning with BERT</a></td><td>Anna Mattinger</td></tr>
+      <tr><td><a href="final-reports/256979211.pdf">Improving minBERT on Downstream Tasks Through Combinatorial Extensions</a></td><td>Yichen Jiang, Ria Calcagno, Senyang Jiang</td></tr>
+      <tr><td><a href="final-reports/256980236.pdf">StudentBERT: Multitask Training with Teacher Models</a></td><td>Shang Jiang, Shengtong Zhang</td></tr>
+      <tr><td>Balancing Act: Evaluating the Interactions Between Multi-Task Learning, Cosine Similarity, and Adversarial Regularization</td><td>Leo Glikbarg, Dhafer Faishal</td></tr>
+      <tr><td>Build, Extend, Repeat, Triumph: Extensions to a BERT Multitask Model</td><td>Oliver Lee, Ethan Hsu, Manat Kaur</td></tr>
+      <tr><td><a href="final-reports/256980385.pdf">Fasting NLP:Slimming Down Models with QLoRA</a></td><td>Ricardo Carrillo</td></tr>
+      <tr><td><a href="final-reports/256980581.pdf">BEST-FiT: Balancing Effective Strategies for Tri-task Fine Tuning</a></td><td>Elijah Kim, Rohan Sanda</td></tr>
+      <tr><td><a href="final-reports/256982841.pdf">Extending minBERT in a Multi-Task Setting</a></td><td>Jean-Philippe Lemay, Veljko Skarich, Joe Wang</td></tr>
+      <tr><td><a href="final-reports/256983806.pdf">Multi-task Learning for BERT</a></td><td>Xinyan He, Wei Zhao</td></tr>
+      <tr><td><a href="final-reports/256983854.pdf">Enhancing BERT with Adapter Fusion: A Strategy for Multi-Task Knowledge Transfer</a></td><td>Hao Xu</td></tr>
+      <tr><td><a href="final-reports/256984634.pdf">Combining Contrastive Learning with Layer Utility Analysis and Experimental Multi-Task Finetuning to Improve mini-BERT Performance</a></td><td>Ellie Vela, Vionna Atef, Ethan Bogle</td></tr>
+      <tr><td><a href="final-reports/256984897.pdf">minBERT</a></td><td>Bryant Mendez Melchor, Gustavo Martinez</td></tr>
+      <tr><td><a href="final-reports/256985051.pdf">minBERT and Downstream Tasks</a></td><td>Jiajing Luo</td></tr>
+      <tr><td>Parameter Efficient Fine Tuning in Multi-Task Learning with minBERT</td><td>Havin E. Hosgur</td></tr>
+      <tr><td><a href="final-reports/256985182.pdf">BERTolomeu: Exploring Methods to Improve Downstream Task Performance with BERT</a></td><td>Flora Yuan, Jack Zhang</td></tr>
+      <tr><td><a href="final-reports/256986159.pdf">Multi-Task Learning for Language Model Fine-Tuning</a></td><td>Anonto Zaman</td></tr>
+      <tr><td><a href="final-reports/256986636.pdf">PradrewBert: The Efficient One</a></td><td>Pradyumna Saligram, Andrew Lanpouthakoun</td></tr>
+      <tr><td>Smarter BERT with Better Understanding and Generalization</td><td>Yujie Gao</td></tr>
+      <tr><td>Multitask BERT for Sentiment Analysis, Paraphrase Detection, and Semantic Textual Similarity</td><td>Brandon Ring</td></tr>
+      <tr><td><a href="final-reports/256987539.pdf">Triple Threat: Exploring Multi-task Training Strategies for BERT</a></td><td>Sally Zhu, Akaash Kolluri</td></tr>
+      <tr><td>NeuSemble: Neural Ensemble of Multitask Learning with minBERT</td><td>Youzhi (Yousef) Liang</td></tr>
+      <tr><td>Bidirectional Encoder Representations from Transformers (BERT) with Mixture of Experts for Sentiment Analysis, Paraphrase Detection, and Semantic Textual Similarity</td><td>David D. Wu</td></tr>
+      <tr><td><a href="final-reports/256988622.pdf">Fine-tuning BERT for Multiple Downstream Tasks</a></td><td>Jianhao Cai</td></tr>
+      <tr><td><a href="final-reports/256988649.pdf">Parts of MinBERT</a></td><td>Monica Hicks, Megan Liu</td></tr>
+      <tr><td><a href="final-reports/256988665.pdf">Improving the performance of miniBERT and BERTaaR (BERT as a Recruiter)</a></td><td>Prabhjot Singh Rai, Jared Isobe</td></tr>
+      <tr><td><a href="final-reports/256988838.pdf">Applying Multitask Fine-Tuning to Sentence-BERT</a></td><td>Alvin Ayuyo</td></tr>
+      <tr><td><a href="final-reports/256988931.pdf">Investigation of BERT Fine-tuning Strategies</a></td><td>Sheena Lai</td></tr>
+      <tr><td><a href="final-reports/256988943.pdf">BERT-Based Multi-Task Learning for Natural Language Understanding</a></td><td>Ray Ortigas</td></tr>
+      <tr><td><a href="final-reports/256989136.pdf">Fine-tuning and Gender Fairness of BERT Models</a></td><td>Kevin Rizk</td></tr>
+      <tr><td>Improving minBert using Multi-Task Fine-Tuning with cosine-similarity</td><td>Eun Sun Song</td></tr>
+      <tr><td><a href="final-reports/256989355.pdf">Exploring Efficient Learning of Small BERT Networks with LoRA and DoRA</a></td><td>Aditri Bhagirath, Moritz Bolling, Daniel Frees</td></tr>
+      <tr><td>Downsizing minBERT without hurting performance</td><td>Nazar Khan</td></tr>
+      <tr><td><a href="final-reports/256989415.pdf">Leveraging PEFT Strategies for Improved Performance and Efficiency in minBERT</a></td><td>Mateo Quiros Bloch, Lara Seyahi, Susan Ahmed</td></tr>
+      <tr><td><a href="final-reports/256989435.pdf">Mastering minBERT: A True Balancing Act</a></td><td>Emma Escandon, Alejandro Rivas, Daniela Uribe</td></tr>
+      <tr><td><a href="final-reports/257186901.pdf">Minh-BERT</a></td><td>Taran Kota</td></tr>      
+    </tbody>
+  </table>
+</div>
+
+<!-- jQuery and Boostrap -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+</body>
+
+</html>

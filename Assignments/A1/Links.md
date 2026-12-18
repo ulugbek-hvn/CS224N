@@ -1,0 +1,2 @@
+- [code](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a1.zip)
+- [preview](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a1_preview/exploring_word_vectors.html)
