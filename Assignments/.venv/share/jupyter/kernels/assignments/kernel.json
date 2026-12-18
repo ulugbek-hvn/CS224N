@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "/Users/ulugbekrahmatullayev28gmail.com/Development/CS224N/Assignments/.venv/bin/python",
+  "-m",
+  "ipykernel_launcher",
+  "-f",
+  "{connection_file}"
+ ],
+ "display_name": "Python (Assignments)",
+ "language": "python",
+ "metadata": {
+  "debugger": true
+ }
+}
