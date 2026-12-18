@@ -2,6 +2,9 @@
 
 [Stanford syllabus and grading](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/) · [Final project](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/project.html)
 
+### Note: "Start Here.html" is the organized, interactive page that you can use to navigate the course easily. 
+
+
 ## 01 Lectures
 
 - [01 Word Vectors](<01 Lectures/01 Word Vectors/>) · Week 1 Tue Apr 2
