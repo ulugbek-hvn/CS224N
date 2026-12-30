@@ -17,6 +17,19 @@ secrets.json
 service-account*.json
 .netrc
 
+# Modal GPU service and local TOML configuration
+*.toml
+*.toml.*
+.modal
+.modal-*
+.modal_*
+modal/
+modal.py
+modal_*.py
+modal-*.py
+*_modal.py
+*-modal.py
+
 # Python and Jupyter
 __pycache__/
 *.py[cod]
