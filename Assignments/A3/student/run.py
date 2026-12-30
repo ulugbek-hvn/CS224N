@@ -158,7 +158,8 @@ def train(args: Dict):
     if np.abs(uniform_init) > 0.:
         print('uniformly initialize parameters [-%f, +%f]' % (uniform_init, uniform_init), file=sys.stderr)
         for p in model.parameters():
-            p.data.uniform_(-uniform_init, uniform_init)
+            with torch.no_grad():
+                p.uniform_(-uniform_init, uniform_init)
 
     vocab_mask = torch.ones(len(vocab.tgt))
     vocab_mask[vocab.tgt['<pad>']] = 0
@@ -283,7 +284,7 @@ def train(args: Dict):
                         print('load previously best model and decay learning rate to %f' % lr, file=sys.stderr)
 
                         # load model
-                        params = torch.load(model_save_path, map_location=lambda storage, loc: storage)
+                        params = torch.load(model_save_path, map_location=lambda storage, loc: storage, weights_only=False)
                         model.load_state_dict(params['state_dict'])
                         model = model.to(device)
 
@@ -311,6 +312,7 @@ def decode(args: Dict[str, str]):
 
     print("load test source sentences from [{}]".format(args['TEST_SOURCE_FILE']), file=sys.stderr)
     test_data_src = read_corpus(args['TEST_SOURCE_FILE'], source='src', vocab_size=3000)
+    test_data_tgt = None
     if args['TEST_TARGET_FILE']:
         print("load test target sentences from [{}]".format(args['TEST_TARGET_FILE']), file=sys.stderr)
         test_data_tgt = read_corpus(args['TEST_TARGET_FILE'], source='tgt', vocab_size=2000)
@@ -326,7 +328,7 @@ def decode(args: Dict[str, str]):
                              beam_size=10,
                              max_decoding_time_step=int(args['--max-decoding-time-step']))
 
-    if args['TEST_TARGET_FILE']:
+    if test_data_tgt is not None:
         top_hypotheses = [hyps[0] for hyps in hypotheses]
         bleu_score = compute_corpus_level_bleu_score(test_data_tgt, top_hypotheses)
         print('Corpus BLEU: {}'.format(bleu_score), file=sys.stderr)

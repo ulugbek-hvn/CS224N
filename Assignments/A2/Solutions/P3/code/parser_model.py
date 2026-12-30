@@ -73,13 +73,20 @@ class ParserModel(nn.Module):
         ### 
         ### See the PDF for hints.
 
+        self.embed_to_hidden_weight = nn.init.xavier_uniform_(nn.Parameter(torch.zeros(self.n_features*self.embed_size, self.hidden_size)))
+        self.embed_to_hidden_bias = nn.init.uniform_(nn.Parameter(torch.zeros(self.hidden_size)))
 
+        self.dropout = nn.Dropout(self.dropout_prob)
+
+        self.hidden_to_logits_weight = nn.init.xavier_uniform_(nn.Parameter(torch.zeros(self.hidden_size, self.n_classes)))
+        self.hidden_to_logits_bias = nn.init.uniform_(nn.Parameter(torch.zeros(self.n_classes)))
 
 
         ### END YOUR CODE
 
     def embedding_lookup(self, w):
-        """ Utilize `w` to select embeddings from embedding matrix `self.embeddings`
+        """ 
+            Utilize `w` to select embeddings from embedding matrix `self.embeddings`
             @param w (Tensor): input tensor of word indices (batch_size, n_features)
 
             @return x (Tensor): tensor of embeddings for words represented in w
@@ -107,7 +114,7 @@ class ParserModel(nn.Module):
         ###     View: https://pytorch.org/docs/stable/tensors.html#torch.Tensor.view
         ###     Flatten: https://pytorch.org/docs/stable/generated/torch.flatten.html
 
-
+        x = self.embeddings[w].flatten(start_dim=1)
 
         ### END YOUR CODE
         return x
@@ -143,6 +150,11 @@ class ParserModel(nn.Module):
         ### Please see the following docs for support:
         ###     Matrix product: https://pytorch.org/docs/stable/torch.html#torch.matmul
         ###     ReLU: https://pytorch.org/docs/stable/nn.html?highlight=relu#torch.nn.functional.relu
+
+        x = self.embedding_lookup(w)
+        h = torch.relu(x@self.embed_to_hidden_weight+self.embed_to_hidden_bias)
+        h = self.dropout(h)
+        logits = h@self.hidden_to_logits_weight+self.hidden_to_logits_bias
 
 
         ### END YOUR CODE

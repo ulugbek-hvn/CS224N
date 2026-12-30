@@ -8,6 +8,7 @@ Haoshen Hong <haoshen@stanford.edu>
 """
 
 import sys
+import collections as col
 
 class PartialParse(object):
     def __init__(self, sentence):
@@ -18,7 +19,11 @@ class PartialParse(object):
         """
         # The sentence being parsed is kept for bookkeeping purposes. Do NOT alter it in your code.
         self.sentence = sentence
-
+        self.stack = ["ROOT"]
+        self.buffer = []
+        for word in sentence:
+            self.buffer.append(word)
+        self.dependencies: list[tuple[str, str]] = []
         ### YOUR CODE HERE (3 Lines)
         ### Your code should initialize the following fields:
         ###     self.stack: The current stack represented as a list with the top of the stack as the
@@ -52,7 +57,21 @@ class PartialParse(object):
         ###         2. Left Arc
         ###         3. Right Arc
 
-
+        if transition=="S":
+            self.stack.append(self.buffer[0])
+            self.buffer.pop(0)
+        elif transition=="LA":
+            left = self.stack[-2]
+            right = self.stack[-1]
+            self.stack.pop(); self.stack.pop()
+            self.dependencies.append((right, left))
+            self.stack.append(right)
+        else:
+            left = self.stack[-2]
+            right = self.stack[-1]
+            self.stack.pop(); self.stack.pop()
+            self.dependencies.append((left, right))
+            self.stack.append(left)
         ### END YOUR CODE
 
     def parse(self, transitions):
@@ -104,6 +123,29 @@ def minibatch_parse(sentences, model, batch_size):
     ###             is being accessed by `partial_parses` and may cause your code to crash.
 
 
+    unfinished_parses: list[tuple[PartialParse, int]] = []
+    finished_parses:  list[tuple[str, str]] = [("", "")] * len(sentences)
+    for i in range(len(sentences)):
+        unfinished_parses.append((PartialParse(sentences[i]), i))
+    
+    while len(unfinished_parses):
+        batch = []; indices = []
+        while len(unfinished_parses) and len(batch)<batch_size:
+            batch.append(unfinished_parses[-1][0])
+            indices.append(unfinished_parses[-1][1])
+            unfinished_parses.pop()
+        ret = model.predict(batch)
+        while len(batch):
+            batch[-1].parse_step(ret[-1])
+            if len(batch[-1].buffer)==0 and len(batch[-1].stack)==1:
+                finished_parses[indices[-1]] = batch[-1].dependencies
+            else:
+                unfinished_parses.append((batch[-1], indices[-1]))
+            batch.pop()
+            indices.pop()
+            ret.pop()
+    dependencies=finished_parses
+
     ### END YOUR CODE
 
     return dependencies
@@ -125,7 +167,6 @@ def test_step(name, transition, stack, buf, deps,
         "{:} test resulted in dependency list {:}, expected {:}".format(name, deps, ex_deps)
     print("{:} test passed!".format(name))
 
-
 def test_parse_step():
     """Simple tests for the PartialParse.parse_step function
     Warning: these are not exhaustive
@@ -136,7 +177,6 @@ def test_parse_step():
               ("ROOT", "cat",), ("sat",), (("cat", "the"),))
     test_step("RIGHT-ARC", "RA", ["ROOT", "run", "fast"], [], [],
               ("ROOT", "run",), (), (("run", "fast"),))
-
 
 def test_parse():
     """Simple tests for the PartialParse.parse function
@@ -151,7 +191,6 @@ def test_parse():
     assert tuple(sentence) == ("parse", "this", "sentence"), \
         "parse test failed: the input sentence should not be modified"
     print("parse test passed!")
-
 
 class DummyModel(object):
     """Dummy model for testing the minibatch_parse function
